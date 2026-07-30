@@ -3,23 +3,20 @@
  */
 export const landingIntro = {
   metaLabel: "What we do",
-  headline: `Rooted across the North of Pakistan, from the Karakoram to the Hindu Kush, we design journeys that follow real roads, real stays, and real time in each valley. No packaged versions, just the North as it unfolds—raw, connected, and alive.`,
+  headline: `We plan trips across Northern Pakistan — Hunza, Skardu, and the Karakoram Highway — with real routes, real stays, and no rigid packages.`,
   cta: { href: "/contact" as const, label: "Get in touch" },
   columns: [
     {
       title: "On the road",
-      body:
-        "We carefully connect stays, trusted drivers, and valley experiences\nso you can explore Hunza, Skardu, and the Karakoram Highway\nas they truly are: raw, real, and unforgettable.",
+      body: "Trusted drivers, vetted stays, and routes built around each valley's real conditions.",
     },
     {
       title: "How we plan",
-      body:
-        "Rather than offering rigid packages, we refine your wishlist into a grounded, actionable journey tailored to the season.\nFrom the viability of specific passes to curated overnight stays, we anticipate the nuances of changing conditions so you can commit with absolute confidence.",
+      body: "We turn your wishlist into a grounded itinerary — timed to the season and the passes.",
     },
     {
-      title: "Let's build your north together",
-      body:
-        "Whether it's your first time or you've already been before, we'll plan something that fits you, your pace, your people,\nand the kind of experience you want to have.\nJust reach out and we'll take it from there.",
+      title: "Let's build your trip",
+      body: "First time or returning, we'll plan something that fits your pace. Just reach out.",
     },
   ] as const,
   /** Three images from the NorthBucketList Instagram set (`public/images/NorthBucketList_insta/`) */

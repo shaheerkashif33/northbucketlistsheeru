@@ -5,7 +5,7 @@ import { routes, site } from "@/lib/content/site";
 const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || site.siteUrl;
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const staticRoutes = [routes.home, routes.discover, routes.trips, routes.about, routes.gallery, routes.contact];
+  const staticRoutes = [routes.home, routes.trips, routes.about, routes.contact];
   const staticEntries: MetadataRoute.Sitemap = staticRoutes.map((path) => ({
     url: `${baseUrl}${path}`,
     lastModified: new Date(),

@@ -8,24 +8,24 @@ import { cn } from "@/lib/utils";
 
 const faq = [
   {
-    q: "What’s the best season for the Karakoram Highway and Hunza?",
-    a: "Generally late spring through early autumn: clearer passes, more predictable road days, and open stays. We’ll flag windows for landslide-prone sections and help you pick dates that match your comfort with altitude and long drives.",
+    q: "What's the best season for Hunza and the KKH?",
+    a: "Late spring through early autumn: clearer passes and open stays. We'll help you pick dates that fit.",
   },
   {
-    q: "Do I need permits or special paperwork for the northern areas?",
-    a: "Some routes and restricted zones need NOCs or route permits. We line up paperwork with your dates and vehicle plan so you’re not turned around at a checkpoint—details are covered before you pay the balance.",
+    q: "Do I need permits for the northern areas?",
+    a: "Some routes need NOCs or permits. We handle the paperwork before you pay the balance.",
   },
   {
-    q: "How do stays and transport work on the road?",
-    a: "We pair you with vetted guesthouses, lodges, and 4x4 or coaster blocks depending on the leg. Inclusions and add-ons are written clearly before you confirm, so you know what’s covered on road days vs. free time.",
+    q: "How do stays and transport work?",
+    a: "Vetted guesthouses and 4x4 or coaster transport, with inclusions written clearly before you confirm.",
   },
   {
-    q: "I’m a first-timer in the mountains. Is that okay?",
-    a: "Yes. We build in acclimation, shorter first days as needed, and clear briefings on altitude, weather, and local etiquette—so you can focus on the views, not the what-ifs.",
+    q: "I'm a first-timer in the mountains — is that okay?",
+    a: "Yes. We build in acclimation and clear briefings so you can focus on the views.",
   },
   {
-    q: "How fast do you reply, and when do I get a route draft?",
-    a: "We aim to answer every inquiry within one business day. A first route draft (dates, broad legs, and ballpark range) usually follows once we have your group size, season, and top valleys in mind.",
+    q: "How fast do you reply?",
+    a: "Within one business day, with a first route draft once we know your dates and group size.",
   },
 ];
 

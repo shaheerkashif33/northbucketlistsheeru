@@ -71,8 +71,8 @@ export const tripsCatalog: readonly TripEntry[] = [
       { src: "/images/minimarg/group.jpeg", alt: "Crew on the Minimarg run" },
     ],
     overview: [
-      "Six days and five nights from Islamabad through Babusar, Astore, Rama Meadows, Minimarg, Deosai, and back down the Kaghan line—built as one continuous story, not a patchwork of generic stops.",
-      "Dates are fixed (3–8 June 2026). PKR 40,000 is the advertised frame; confirm inclusions and add-ons with us before you lock a seat.",
+      "Six days from Islamabad through Babusar, Astore, Rama Meadows, Minimarg, and Deosai — one continuous route, not a patchwork of stops.",
+      "Fixed dates: 3–8 June 2026. PKR 40,000. Confirm inclusions with us before booking.",
     ],
     whereWeGo: [
       {

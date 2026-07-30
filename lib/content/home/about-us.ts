@@ -6,9 +6,9 @@ export const aboutUsContent = {
   label: "About North Bucket List",
   title: { line1: "About", line2: "North Bucket List." },
   paragraphs: [
-    "At North Bucket List, we plan trips across the north that are built around you—what you want, how you want to travel, and the kind of experience you're looking for. It's not just about putting together an itinerary. It's about creating moments you'll actually remember, the kind that turn strangers into friends and trips into something you carry with you long after it ends.",
-    "From where you stay to how you get there, everything is handled properly so you don't have to stress about the details. You can just show up, take it all in, and enjoy the journey the way it's meant to be.",
-    "How we work… We prioritize safe and well-planned travel with trusted drivers, local hosts, and carefully chosen seasons. Our itineraries are flexible, giving you space to truly experience the mountains without feeling rushed.",
+    "We plan trips across the north built around you — what you want, how you want to travel, and the moments you'll actually remember.",
+    "From where you stay to how you get there, it's handled properly. You just show up and take it in.",
+    "Trusted drivers, local hosts, and carefully chosen seasons. Flexible itineraries, no rush.",
   ] as const,
   onEveryTrip: "At North Bucket List, every trip is designed to be real, memorable, and transformative.",
   card: {

@@ -8,11 +8,10 @@ import { site } from "@/lib/content/site";
 import { BRAND_ACCENT_HEX } from "@/lib/constants/brand";
 
 const navLinks: { n: string; name: string; href: string }[] = [
-  { n: "01", name: "Discover", href: "/discover" },
+  { n: "01", name: "Home", href: "/" },
   { n: "02", name: "About", href: "/about" },
   { n: "03", name: "Trips", href: "/trips" },
-  { n: "04", name: "Gallery", href: "/gallery" },
-  { n: "05", name: "Contact", href: "/contact" },
+  { n: "04", name: "Contact", href: "/contact" },
 ];
 
 export function FooterSection() {
