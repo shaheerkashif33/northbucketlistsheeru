@@ -100,7 +100,7 @@ export function TestimonialsSection({
     <section
       id="traveler-stories"
       ref={sectionRef}
-      className="relative py-16 lg:py-20 bg-foreground text-background overflow-hidden"
+      className="relative py-16 lg:py-20 bg-primary text-primary-foreground overflow-hidden"
     >
       {/* ASCII background pattern */}
       <div className="absolute inset-0 font-mono text-[10px] text-background/[0.02] leading-tight overflow-hidden whitespace-pre select-none" aria-hidden>

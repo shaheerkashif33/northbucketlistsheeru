@@ -5,6 +5,8 @@ import { LandingIntroSection } from "@/components/landing/home/landing-intro-sec
 import { AboutUsSection } from "@/components/landing/home/about-us-section";
 import { FeaturedTripsSection } from "@/components/landing/home/featured-trips-section";
 import { TestimonialsSection } from "@/components/landing/home/testimonials-section";
+import { FaqSection } from "@/components/landing/shared/faq-section";
+import { homeFaq } from "@/lib/content/home/faq";
 import { routes } from "@/lib/content/site";
 
 export const metadata: Metadata = {
@@ -37,6 +39,13 @@ export default function Home() {
       <AboutUsSection />
       <FeaturedTripsSection />
       <TestimonialsSection />
+      <FaqSection
+        idPrefix="home-faq"
+        kicker={homeFaq.kicker}
+        title={homeFaq.title}
+        description={homeFaq.description}
+        items={homeFaq.items}
+      />
     </SiteLayout>
   );
 }
